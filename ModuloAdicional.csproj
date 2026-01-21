@@ -1,0 +1,359 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B78830F5-8FA1-4A48-A0D4-75311F21724B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ModuloAdicional</RootNamespace>
+    <AssemblyName>ModuloAdicional</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ApplicationIcon>ModuloAdicional.ico</ApplicationIcon>
+    <StartupObject>ModuloAdicional.My.MyApplication</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="MySql.Data" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="aletras.cs" />
+    <Compile Include="Conn_Local.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormListadoFormasDePago.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormListadoFormasDePago.Designer.cs">
+      <DependentUpon>FormListadoFormasDePago.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormModificarTicket.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormModificarTicket.Designer.cs">
+      <DependentUpon>FormModificarTicket.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormRespaldoSQL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormRespaldoSQL.Designer.cs">
+      <DependentUpon>FormRespaldoSQL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmAlertaDePanico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmAlertaDePanico.Designer.cs">
+      <DependentUpon>FrmAlertaDePanico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAutoFactura.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAutoFactura.Designer.cs">
+      <DependentUpon>frmAutoFactura.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAutoUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAutoUpdate.Designer.cs">
+      <DependentUpon>frmAutoUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAvisoDistintoTodas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAvisoDistintoTodas.Designer.cs">
+      <DependentUpon>frmAvisoDistintoTodas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAvisoTodas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAvisoTodas.Designer.cs">
+      <DependentUpon>frmAvisoTodas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmBitacora.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmBitacora.Designer.cs">
+      <DependentUpon>FrmBitacora.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDatosEmpresa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDatosEmpresa.Designer.cs">
+      <DependentUpon>frmDatosEmpresa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDownLicencias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDownLicencias.Designer.cs">
+      <DependentUpon>frmDownLicencias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEditarTicketvb.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEditarTicketvb.Designer.cs">
+      <DependentUpon>frmEditarTicketvb.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEditarTurnos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEditarTurnos.Designer.cs">
+      <DependentUpon>frmEditarTurnos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmElegirEmpresa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmElegirEmpresa.Designer.cs">
+      <DependentUpon>frmElegirEmpresa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEliminar1Producto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEliminar1Producto.Designer.cs">
+      <DependentUpon>frmEliminar1Producto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEliminarProdFormasdePago.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEliminarProdFormasdePago.Designer.cs">
+      <DependentUpon>frmEliminarProdFormasdePago.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEliminarProducto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEliminarProducto.Designer.cs">
+      <DependentUpon>frmEliminarProducto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEmail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEmail.Designer.cs">
+      <DependentUpon>frmEmail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEMPF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEMPF.Designer.cs">
+      <DependentUpon>frmEMPF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmImprimir_Tickets.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmImprimir_Tickets.Designer.cs">
+      <DependentUpon>frmImprimir_Tickets.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLicencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLicencia.Designer.cs">
+      <DependentUpon>frmLicencia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLicencias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLicencias.Designer.cs">
+      <DependentUpon>frmLicencias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmModificarTicket.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmModificarTicket.Designer.cs">
+      <DependentUpon>FrmModificarTicket.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmParametros.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmParametros.Designer.cs">
+      <DependentUpon>frmParametros.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmProductos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmProductos.Designer.cs">
+      <DependentUpon>frmProductos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmRemplazarProductos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmRemplazarProductos.Designer.cs">
+      <DependentUpon>FrmRemplazarProductos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmReportes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReportes.Designer.cs">
+      <DependentUpon>frmReportes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmServConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmServConfig.Designer.cs">
+      <DependentUpon>frmServConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmServLocales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmServLocales.Designer.cs">
+      <DependentUpon>frmServLocales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTablasSQL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTablasSQL.Designer.cs">
+      <DependentUpon>frmTablasSQL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUsuario.Designer.cs">
+      <DependentUpon>frmUsuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmUsuariosPerfiles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmUsuariosPerfiles.Designer.cs">
+      <DependentUpon>FrmUsuariosPerfiles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmWaitMsg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmWaitMsg.Designer.cs">
+      <DependentUpon>frmWaitMsg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gIco.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gIco.Designer.cs">
+      <DependentUpon>gIco.cs</DependentUpon>
+    </Compile>
+    <Compile Include="main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="main.Designer.cs">
+      <DependentUpon>main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Microsoft\Office\Interop\Excel\AppEvents.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\AppEvents_Event.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Application.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\DocEvents.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\DocEvents_Event.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Range.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Sheets.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Workbook.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\WorkbookEvents.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\WorkbookEvents_Event.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Workbooks.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Worksheet.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\_Application.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\_Workbook.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\_Worksheet.cs" />
+    <Compile Include="My\MyApplication.cs" />
+    <Compile Include="My\MyComputer.cs" />
+    <Compile Include="My\MyProject.cs" />
+    <Compile Include="My\MySettings.Designer.cs">
+      <DependentUpon>MySettings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="My\MySettingsProperty.cs" />
+    <Compile Include="My\Resources\Resources.cs" />
+    <Compile Include="OrdenaComoYoQuiero.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RawPrinterHelper.cs" />
+    <Compile Include="rIco.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="rIco.Designer.cs">
+      <DependentUpon>rIco.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RowComparer.cs" />
+    <Compile Include="SqlQuery.cs" />
+    <Compile Include="SqlQuery_Conn.cs" />
+    <Compile Include="Tools.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Form1.resources" />
+    <EmbeddedResource Include="FormListadoFormasDePago.resources" />
+    <EmbeddedResource Include="FormModificarTicket.resources" />
+    <EmbeddedResource Include="FormRespaldoSQL.resources" />
+    <EmbeddedResource Include="FrmAlertaDePanico.resources" />
+    <EmbeddedResource Include="frmAutoFactura.resources" />
+    <EmbeddedResource Include="frmAutoUpdate.resources" />
+    <EmbeddedResource Include="frmAvisoDistintoTodas.resources" />
+    <EmbeddedResource Include="frmAvisoTodas.resources" />
+    <EmbeddedResource Include="FrmBitacora.resources" />
+    <EmbeddedResource Include="frmDatosEmpresa.resources" />
+    <EmbeddedResource Include="frmDownLicencias.resources" />
+    <EmbeddedResource Include="frmEditarTicketvb.resources" />
+    <EmbeddedResource Include="frmEditarTurnos.resources" />
+    <EmbeddedResource Include="frmElegirEmpresa.resources" />
+    <EmbeddedResource Include="frmEliminar1Producto.resources" />
+    <EmbeddedResource Include="frmEliminarProdFormasdePago.resources" />
+    <EmbeddedResource Include="frmEliminarProducto.resources" />
+    <EmbeddedResource Include="frmEmail.resources" />
+    <EmbeddedResource Include="frmEMPF.resources" />
+    <EmbeddedResource Include="frmImprimir_Tickets.resources" />
+    <EmbeddedResource Include="frmLicencia.resources" />
+    <EmbeddedResource Include="frmLicencias.resources" />
+    <EmbeddedResource Include="frmLogin.resources" />
+    <EmbeddedResource Include="FrmModificarTicket.resources" />
+    <EmbeddedResource Include="frmParametros.resources" />
+    <EmbeddedResource Include="frmProductos.resources" />
+    <EmbeddedResource Include="FrmRemplazarProductos.resources" />
+    <EmbeddedResource Include="frmReportes.resources" />
+    <EmbeddedResource Include="frmServConfig.resources" />
+    <EmbeddedResource Include="frmServLocales.resources" />
+    <EmbeddedResource Include="frmTablasSQL.resources" />
+    <EmbeddedResource Include="frmUsuario.resources" />
+    <EmbeddedResource Include="FrmUsuariosPerfiles.resources" />
+    <EmbeddedResource Include="frmWaitMsg.resources" />
+    <EmbeddedResource Include="gIco.resources" />
+    <EmbeddedResource Include="main.resources" />
+    <EmbeddedResource Include="Resources.resources" />
+    <EmbeddedResource Include="rIco.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My\MySettings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>MySettings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
